@@ -1,0 +1,11 @@
+{
+  "name": "automation-playwright",
+  "version": "1.0.0",
+  "description": "Playwright Automation Testing",
+  "scripts": {
+    "test": "pytest levelup.py -v"
+  },
+  "dependencies": {
+    "playwright": "^1.44.0"
+  }
+}
